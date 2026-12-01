@@ -1,4 +1,3 @@
-import coupleImg from "@/assets/couple.jpg";
 const story1 = "https://media.invitestory.in/sage-parchment/src/assets/story-1.jpg";
 const story2 = "https://media.invitestory.in/sage-parchment/src/assets/story-2.jpg";
 const story3 = "https://media.invitestory.in/sage-parchment/src/assets/story-3.jpg";
@@ -6,7 +5,6 @@ import { invitation } from "@/config/invitation";
 import { Reveal } from "./Reveal";
 
 const IMAGES: Record<string, string> = {
-  couple: coupleImg,
   "story-1": story1,
   "story-2": story2,
   "story-3": story3,

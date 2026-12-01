@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { X } from "lucide-react";
-import coupleImg from "@/assets/couple.jpg";
 const heroArch = "https://media.invitestory.in/sage-parchment/src/assets/hero-arch.jpg";
 const story1 = "https://media.invitestory.in/sage-parchment/src/assets/story-1.jpg";
 const story2 = "https://media.invitestory.in/sage-parchment/src/assets/story-2.jpg";
@@ -9,7 +8,6 @@ const story3 = "https://media.invitestory.in/sage-parchment/src/assets/story-3.j
 import { Reveal } from "./Reveal";
 
 const PHOTOS = [
-  { src: coupleImg, alt: "Nischay and Tashu", portrait: true },
   { src: story2, alt: "Lotus garden celebration illustration", portrait: false },
   { src: story1, alt: "Sacred mandap wedding illustration", portrait: false },
   { src: story3, alt: "Festive mehendi and haldi illustration", portrait: false },

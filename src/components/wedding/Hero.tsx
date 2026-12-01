@@ -69,16 +69,6 @@ export function Hero() {
         </motion.h1>
 
         <motion.div
-          initial={{ opacity: 0 }}
-          animate={opened ? { opacity: 1 } : false}
-          transition={{ duration: 1, delay: 0.6 }}
-          className="mx-auto mt-3 max-w-md space-y-0.5 text-xs text-ink/80"
-        >
-          <p>{couple.groomGrandparents}</p>
-          <p>{couple.brideParents}</p>
-        </motion.div>
-
-        <motion.div
           initial={{ opacity: 0, scaleX: 0.4 }}
           animate={opened ? { opacity: 1, scaleX: 1 } : false}
           transition={{ duration: 1.2, delay: 0.8 }}
