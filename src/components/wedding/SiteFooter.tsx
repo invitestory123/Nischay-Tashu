@@ -17,7 +17,7 @@ export function SiteFooter() {
         height={912}
         className="absolute inset-0 -z-10 h-full w-full object-cover object-bottom"
       />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-parchment/55" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-parchment/75" />
       <div
         aria-hidden
         className="absolute inset-x-0 top-0 -z-10 h-40 bg-gradient-to-b from-parchment to-transparent"

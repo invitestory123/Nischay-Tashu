@@ -18,11 +18,14 @@ export function Hero() {
   return (
     <section
       ref={ref}
-      className="relative flex min-h-[100svh] flex-col items-center justify-between overflow-hidden bg-parchment"
+      className="relative flex min-h-[100svh] flex-col items-center justify-end overflow-hidden bg-parchment"
     >
       <AuroraBackdrop />
 
-      <motion.div style={{ y: imgY }} className="absolute -top-10 inset-x-0 bottom-0">
+      <motion.div
+        style={{ y: imgY }}
+        className="absolute inset-x-0 top-0 h-[62svh] sm:h-[65svh]"
+      >
         <img
           src={heroArch}
           alt="Illustrated Mughal arch with an Indian bride and groom surrounded by lotus flowers"
@@ -30,21 +33,18 @@ export function Hero() {
           height={1536}
           className="h-full w-full object-cover object-top"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-pine/25 via-transparent via-40% to-parchment" />
+        <div className="absolute inset-0 bg-gradient-to-b from-pine/20 via-transparent via-45% to-parchment" />
       </motion.div>
-
-      {/* Fixed bottom gradient to guarantee seamless transition to next section */}
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-80 bg-gradient-to-t from-parchment via-parchment/95 via-65% to-transparent" />
 
       <motion.div
         style={{ y: textY }}
-        className="relative z-20 mt-auto w-full px-6 pt-24 pb-8 text-center"
+        className="relative z-20 mt-[44svh] w-full bg-gradient-to-t from-parchment via-parchment via-80% to-transparent px-6 pt-20 pb-4 text-center sm:mt-[46svh]"
       >
         <motion.p
           initial={{ opacity: 0, y: 16 }}
           animate={opened ? { opacity: 1, y: 0 } : false}
           transition={{ duration: 1, delay: 0.2 }}
-          className="text-[0.7rem] tracking-[0.28em] text-ink/75 uppercase"
+          className="text-[0.72rem] font-medium tracking-[0.28em] text-pine uppercase"
         >
           {invite.kicker}
         </motion.p>
@@ -53,28 +53,32 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={opened ? { opacity: 1 } : false}
           transition={{ duration: 1, delay: 0.3 }}
-          className="mx-auto mt-2 max-w-sm text-xs leading-relaxed text-ink/75"
+          className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-ink/85"
         >
           {invite.line}
         </motion.p>
 
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          animate={opened ? { opacity: 1, y: 0 } : false}
+        <motion.h1
+          initial={{ opacity: 0, y: 24, letterSpacing: "0.32em" }}
+          animate={opened ? { opacity: 1, y: 0, letterSpacing: "0.14em" } : false}
           transition={{ duration: 1.4, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          className="mx-auto mt-4 max-w-md"
+          className="mx-auto mt-4 max-w-lg text-4xl leading-tight font-light text-pine uppercase sm:text-5xl"
         >
-          <h1 className="text-4xl leading-tight font-light tracking-[0.16em] text-pine uppercase sm:text-5xl">
-            {couple.groomShort}
-          </h1>
-          <p className="mt-1 text-[0.7rem] text-ink/70">{couple.groomGrandparents}</p>
-          <span className="my-2 inline-block font-display text-2xl lowercase italic text-gold">
+          {couple.groomShort}
+          <span className="mx-3 inline-block font-display text-2xl lowercase italic text-gold">
             weds
           </span>
-          <p className="font-display text-4xl leading-tight font-light tracking-[0.16em] text-pine uppercase sm:text-5xl">
-            {couple.brideShort}
-          </p>
-          <p className="mt-1 text-[0.7rem] text-ink/70">{couple.brideParents}</p>
+          {couple.brideShort}
+        </motion.h1>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={opened ? { opacity: 1 } : false}
+          transition={{ duration: 1, delay: 0.6 }}
+          className="mx-auto mt-3 max-w-md space-y-0.5 text-xs text-ink/80"
+        >
+          <p>{couple.groomGrandparents}</p>
+          <p>{couple.brideParents}</p>
         </motion.div>
 
         <motion.div
@@ -87,8 +91,8 @@ export function Hero() {
         <motion.p
           initial={{ opacity: 0 }}
           animate={opened ? { opacity: 1 } : false}
-          transition={{ duration: 1, delay: 1.1 }}
-          className="mt-4 font-display text-3xl tracking-[0.18em] text-gold"
+          transition={{ duration: 1, delay: 1.05 }}
+          className="mt-4 font-display text-3xl tracking-[0.18em] text-pine"
         >
           {event.dateLabel}
         </motion.p>
@@ -96,8 +100,8 @@ export function Hero() {
         <motion.p
           initial={{ opacity: 0 }}
           animate={opened ? { opacity: 1 } : false}
-          transition={{ duration: 1, delay: 1.25 }}
-          className="mt-1.5 text-[0.72rem] tracking-[0.26em] text-ink/70 uppercase"
+          transition={{ duration: 1, delay: 1.2 }}
+          className="mt-1.5 text-[0.72rem] tracking-[0.26em] text-ink/80 uppercase"
         >
           {venue.name}, Greater Noida
         </motion.p>
