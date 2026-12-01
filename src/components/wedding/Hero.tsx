@@ -22,10 +22,7 @@ export function Hero() {
     >
       <AuroraBackdrop />
 
-      <motion.div
-        style={{ y: imgY }}
-        className="absolute inset-x-0 top-0 h-[62svh] sm:h-[65svh]"
-      >
+      <motion.div style={{ y: imgY }} className="absolute inset-x-0 top-0 h-[62svh] sm:h-[65svh]">
         <img
           src={heroArch}
           alt="Illustrated Mughal arch with an Indian bride and groom surrounded by lotus flowers"
