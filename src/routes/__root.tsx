@@ -84,20 +84,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         property: "og:description",
         content:
-          "Smt. Anita & Shri Manoj Chaudhary cordially invite you to the wedding celebrations of Nischay & Tashu — Lagan on Dec 7, Wedding on Dec 11, and Reception on Dec 16, 2026.",
+          "Smt. Anita & Shri Manoj Chaudhary cordially invite you to the wedding celebrations of Nischay & Tashu — Lagan on 7th Dec, Wedding on 11th Dec, and Reception on 16th Dec 2026.",
       },
-      { property: "og:image", content: "/og-image.jpg" },
+      { property: "og:image", content: "https://nischay-tashu.inviteby.top/og-image.jpg" },
       { property: "og:image:alt", content: "Nischay & Tashu Wedding Invitation" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://nischay-tashu.inviteby.top/" },
       { property: "og:site_name", content: "Nischay & Tashu Wedding" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Nischay & Tashu — Wedding Invitation" },
       {
         name: "twitter:description",
         content:
-          "Smt. Anita & Shri Manoj Chaudhary cordially invite you to the wedding celebrations of Nischay & Tashu — Lagan on Dec 7, Wedding on Dec 11, and Reception on Dec 16, 2026.",
+          "Smt. Anita & Shri Manoj Chaudhary cordially invite you to the wedding celebrations of Nischay & Tashu — Lagan on 7th Dec, Wedding on 11th Dec, and Reception on 16th Dec 2026.",
       },
-      { name: "twitter:image", content: "/og-image.jpg" },
+      { name: "twitter:image", content: "https://nischay-tashu.inviteby.top/og-image.jpg" },
     ],
     links: [
       {

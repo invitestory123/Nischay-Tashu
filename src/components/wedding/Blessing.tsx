@@ -12,7 +12,10 @@ export function Blessing() {
         <p className="mt-5 font-display text-lg leading-relaxed italic text-ink/75">
           “{blessing.translation}”
         </p>
-        <p className="mt-4 text-[0.6rem] tracking-[0.3em] text-gold uppercase">{blessing.source}</p>
+        <p className="mt-5 font-display text-lg italic text-gold">{blessing.sourceLead}</p>
+        <p className="mt-1 text-[0.72rem] font-medium tracking-[0.24em] text-pine uppercase">
+          {blessing.source}
+        </p>
         <div className="mx-auto mt-8 w-20 gold-rule" />
       </Reveal>
     </section>

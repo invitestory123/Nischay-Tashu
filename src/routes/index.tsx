@@ -16,8 +16,8 @@ const title = meta?.title ?? `${couple.groomShort} & ${couple.brideShort} — We
 const description =
   meta?.description ??
   `${couple.groom} and ${couple.bride} invite you to celebrate their wedding on ${event.dateLabel} at ${venue.name}, ${venue.address}.`;
-const ogUrl = meta?.url ?? "/";
-const ogImage = meta?.image ?? "/og-image.jpg";
+const ogUrl = meta?.url ?? "https://nischay-tashu.inviteby.top/";
+const ogImage = meta?.image ?? "https://nischay-tashu.inviteby.top/og-image.jpg";
 const siteName = meta?.siteName ?? `${couple.groomShort} & ${couple.brideShort} Wedding`;
 
 export const Route = createFileRoute("/")({

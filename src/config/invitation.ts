@@ -103,7 +103,7 @@ export const invitation = {
       year: "11th Dec 2026",
       title: "The Wedding Day",
       text: "From Ghurchari and the joyful Baraat to the sacred pheras under the stars at Awadh Greens.",
-      image: "couple",
+      image: "story-3",
     },
     {
       year: "16th Dec 2026",
@@ -115,7 +115,8 @@ export const invitation = {
   blessing: {
     line: "Mere Bhai Ki Shaadi Hai, Aap Zaroor Aana!",
     translation: "We are waiting to celebrate this special day with you!",
-    source: "Love, Anushka, Rudra & Mansha",
+    sourceLead: "Love,",
+    source: "Anushka, Rudra & Mansha",
   },
   song: {
     title: "O Rangrez",
@@ -133,9 +134,9 @@ export const invitation = {
   meta: {
     title: "Nischay & Tashu — Wedding Invitation",
     description:
-      "Smt. Anita & Shri Manoj Chaudhary cordially invite you to the wedding celebrations of Nischay & Tashu — Lagan on Dec 7, Wedding on Dec 11, and Reception on Dec 16, 2026.",
-    url: "/",
-    image: "/og-image.jpg",
+      "Smt. Anita & Shri Manoj Chaudhary cordially invite you to the wedding celebrations of Nischay & Tashu — Lagan on 7th Dec, Wedding on 11th Dec, and Reception on 16th Dec 2026.",
+    url: "https://nischay-tashu.inviteby.top/",
+    image: "https://nischay-tashu.inviteby.top/og-image.jpg",
     siteName: "Nischay & Tashu Wedding",
   },
 } as const;
